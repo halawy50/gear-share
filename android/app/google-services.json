@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "318002726670",
+    "firebase_url": "https://shfa-bc9db-default-rtdb.firebaseio.com",
+    "project_id": "shfa-bc9db",
+    "storage_bucket": "shfa-bc9db.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318002726670:android:b922bc51ca1b7b97a3b95f",
+        "android_client_info": {
+          "package_name": "com.gearshare.gear_share"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrynGOFuq859XXWEpCf_YfJl9BZ23Hef4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318002726670:android:fab34d4b80cee7dea3b95f",
+        "android_client_info": {
+          "package_name": "com.gearshare_dashboard.gearshare_dashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrynGOFuq859XXWEpCf_YfJl9BZ23Hef4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
